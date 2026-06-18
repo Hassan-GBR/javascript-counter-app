@@ -1,0 +1,45 @@
+#Numbero0{
+    text-align: center;
+    font-size: 10em;
+    font-family: Helvetica;
+}
+
+.buttons{
+text-align: center;
+padding: 20px 40px;
+margin-top: -100px;
+font-size: 1.3em;
+color: hsl(0, 0%, 0%);
+cursor: pointer;
+
+}
+
+#resetbtn{
+   background-color: hsl(180, 100%, 75%);
+    border-radius: 8px;
+    border-color: hsl(0, 0%, 0%);
+    transition: background-color 0.50s;
+    
+}
+#increasebtn{
+    background-color: hsl(180, 100%, 75%);
+    border-radius: 8px;
+    border-color: hsl(0, 0%, 0%);
+      transition: background-color 0.50s;
+}
+    #decreasebtn{
+    background-color: hsl(180, 100%, 75%);
+    border-radius: 8px;
+    border-color: hsl(0, 0%, 0%);
+      transition: background-color 0.50s;
+   
+}
+
+#resetbtn:hover{
+     background-color: hsl(180, 63%, 65%);
+}
+#increasebtn:hover{
+     background-color: hsl(180, 63%, 65%);}
+ #decreasebtn:hover{
+     background-color: hsl(180, 63%, 65%);
+}
